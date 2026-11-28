@@ -759,7 +759,7 @@ text-decoration: underline;
 
 
 .intro h1{
-  font-size:4em;
+  font-size:3em;
   color:#FDE9C7;
   text-align: center;
 
@@ -792,6 +792,12 @@ h1{
 
 h2{font-size:3.2rem;}
 
+.intro h1{
+  font-size:4em;
+  color:#FDE9C7;
+  text-align: center;
+
+}
 
   #flex3 {
   display:flex;
